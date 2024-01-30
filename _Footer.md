@@ -1,1 +1,1 @@
-[Начална страница](https://github.com/ivaylagergova/ComputerSecurity/wiki)
+&#169; Ивайла Гергова 22250822011
