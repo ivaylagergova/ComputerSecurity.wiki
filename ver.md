@@ -1,3 +1,21 @@
+<table>
+  <tr>
+    <td colspan="10">КОНЗОЛНИ КОМАНДИ</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/ver">ver</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/hostname">hostname</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/systeminfo">systeminfo</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/tasklistsvc">tasklist/svc</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/ipconfig">ipconfig</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/netuser">net user</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/netlocalgroup">net localgroup</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/netaccounts">net accounts</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/wmicuseraccountgetname">wmic useraccount get name,sid</a></td>
+    <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/netstat">netstat-a</a></td>
+  </tr>
+</table>
+
 # **VER**
 
 Командата *ver* в Windows се използва за показване на версията на операционната система. Когато я изпълните в командния интерфейс на Windows, тя просто връща информация за текущата версия на операционната система. Ето някои важни точки за командата *ver*:
