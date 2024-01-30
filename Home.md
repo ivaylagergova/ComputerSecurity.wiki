@@ -1,7 +1,7 @@
 # **Welcome to the ComputerSecurity wiki!**
-## Created by Ivayla Gergova
+## Created by *Ivayla Gergova*
 
-|*Table of contents*|
+|Table of contents|
 |-|
 |[1](https://github.com/ivaylagergova/ComputerSecurity/wiki/1)|
 |[2](https://github.com/ivaylagergova/ComputerSecurity/wiki/2)|
