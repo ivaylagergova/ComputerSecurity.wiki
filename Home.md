@@ -1,7 +1,7 @@
 # **Добре дошли в публичното хранилище ComputerSecurity!**
 ## Създадено от *Ивайла Гергова*
 
-<center>
+
 |Table of contents|
 |-|
 |[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/ver)|
@@ -14,4 +14,3 @@
 |[net accounts](https://github.com/ivaylagergova/ComputerSecurity/wiki/netaccounts)|
 |[wmic useraccount get name,sid](https://github.com/ivaylagergova/ComputerSecurity/wiki/wmicuseraccountgetname)|
 |[netstat-a](https://github.com/ivaylagergova/ComputerSecurity/wiki/netstat)|
-</center>
