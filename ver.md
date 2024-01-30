@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td colspan="10">КОНЗОЛНИ КОМАНДИ</td>
+  <td colspan="11">Конзолни команди</td>
   </tr>
   <tr>
     <td><a href="https://github.com/ivaylagergova/ComputerSecurity/wiki/ver">ver</a></td>
