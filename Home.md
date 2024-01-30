@@ -3,7 +3,7 @@
 
 <img src="https://www.pngkey.com/png/detail/130-1306484_in-case-of-cyberattack-pull-cables-case-of.png" alt="In Case Of Cyberattack Pull Cables - Case Of Cyber Attack Break Glass@pngkey.com">
 
-|Table of contents|
+|КОНЗОЛНИ КОМАНДИ|
 |-|
 |[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/ver)|
 |[hostname](https://github.com/ivaylagergova/ComputerSecurity/wiki/hostname)|
