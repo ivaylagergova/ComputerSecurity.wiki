@@ -1,7 +1,7 @@
 # **Добре дошли в публичното хранилище ComputerSecurity!**
 ## Създадено от *Ивайла Гергова*
 
-![Computer Security](https://www.pexels.com/photo/crop-cyber-spy-hacking-computer-system-in-darkness-5240545/)
+<img src="https://www.pngkey.com/png/detail/130-1306484_in-case-of-cyberattack-pull-cables-case-of.png" alt="In Case Of Cyberattack Pull Cables - Case Of Cyber Attack Break Glass@pngkey.com">
 
 |Table of contents|
 |-|
