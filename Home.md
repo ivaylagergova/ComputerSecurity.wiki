@@ -3,13 +3,13 @@
 
 |Table of contents|
 |-|
-|[1](https://github.com/ivaylagergova/ComputerSecurity/wiki/1)|
-|[2](https://github.com/ivaylagergova/ComputerSecurity/wiki/2)|
-|[3](https://github.com/ivaylagergova/ComputerSecurity/wiki/3)|
-|[4](https://github.com/ivaylagergova/ComputerSecurity/wiki/4)|
-|[5](https://github.com/ivaylagergova/ComputerSecurity/wiki/5)|
-|[6](https://github.com/ivaylagergova/ComputerSecurity/wiki/6)|
-|[7](https://github.com/ivaylagergova/ComputerSecurity/wiki/7)|
-|[8](https://github.com/ivaylagergova/ComputerSecurity/wiki/8)|
-|[9](https://github.com/ivaylagergova/ComputerSecurity/wiki/9)|
-|[10](https://github.com/ivaylagergova/ComputerSecurity/wiki/10)|
+|[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/1)|
+|[hostname](https://github.com/ivaylagergova/ComputerSecurity/wiki/2)|
+|[systeminfo](https://github.com/ivaylagergova/ComputerSecurity/wiki/3)|
+|[tasklist /svc](https://github.com/ivaylagergova/ComputerSecurity/wiki/4)|
+|[ipconfig](https://github.com/ivaylagergova/ComputerSecurity/wiki/5)|
+|[net user](https://github.com/ivaylagergova/ComputerSecurity/wiki/6)|
+|[net localgroup](https://github.com/ivaylagergova/ComputerSecurity/wiki/7)|
+|[net accounts](https://github.com/ivaylagergova/ComputerSecurity/wiki/8)|
+|[wmic useraccount get name,sid](https://github.com/ivaylagergova/ComputerSecurity/wiki/9)|
+|[netstat-a](https://github.com/ivaylagergova/ComputerSecurity/wiki/10)|
