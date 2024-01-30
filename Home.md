@@ -12,4 +12,4 @@
 |[net localgroup](https://github.com/ivaylagergova/ComputerSecurity/wiki/netlocalgroup)|
 |[net accounts](https://github.com/ivaylagergova/ComputerSecurity/wiki/netaccounts)|
 |[wmic useraccount get name,sid](https://github.com/ivaylagergova/ComputerSecurity/wiki/wmicuseraccountgetname)|
-|[netstat-a](https://github.com/ivaylagergova/ComputerSecurity/wiki/netstat-a)|
+|[netstat-a](https://github.com/ivaylagergova/ComputerSecurity/wiki/netstat)|
