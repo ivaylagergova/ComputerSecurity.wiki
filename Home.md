@@ -1,8 +1,6 @@
 # **Добре дошли в публичното хранилище ComputerSecurity!**
 ## Създадено от *Ивайла Гергова*
 
-<img src="https://www.pngkey.com/png/detail/130-1306484_in-case-of-cyberattack-pull-cables-case-of.png" alt="In Case Of Cyberattack Pull Cables - Case Of Cyber Attack Break Glass@pngkey.com">
-
 |КОНЗОЛНИ КОМАНДИ|
 |-|
 |[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/ver)|
@@ -15,3 +13,5 @@
 |[net accounts](https://github.com/ivaylagergova/ComputerSecurity/wiki/netaccounts)|
 |[wmic useraccount get name,sid](https://github.com/ivaylagergova/ComputerSecurity/wiki/wmicuseraccountgetname)|
 |[netstat-a](https://github.com/ivaylagergova/ComputerSecurity/wiki/netstat)|
+
+<img src="https://www.pngkey.com/png/detail/130-1306484_in-case-of-cyberattack-pull-cables-case-of.png" alt="In Case Of Cyberattack Pull Cables - Case Of Cyber Attack Break Glass@pngkey.com">
