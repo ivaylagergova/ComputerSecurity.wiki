@@ -6,7 +6,7 @@
 |[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/ver)|
 |[hostname](https://github.com/ivaylagergova/ComputerSecurity/wiki/hostname)|
 |[systeminfo](https://github.com/ivaylagergova/ComputerSecurity/wiki/systeminfo)|
-|[tasklist/svc](https://github.com/ivaylagergova/ComputerSecurity/wiki/tasklist/svc)|
+|[tasklist/svc](https://github.com/ivaylagergova/ComputerSecurity/wiki/tasklistsvc)|
 |[ipconfig](https://github.com/ivaylagergova/ComputerSecurity/wiki/ipconfig)|
 |[net user](https://github.com/ivaylagergova/ComputerSecurity/wiki/netuser)|
 |[net localgroup](https://github.com/ivaylagergova/ComputerSecurity/wiki/netlocalgroup)|
