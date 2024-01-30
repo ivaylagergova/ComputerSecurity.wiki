@@ -8,7 +8,7 @@
 |[systeminfo](https://github.com/ivaylagergova/ComputerSecurity/wiki/systeminfo)|
 |[tasklist/svc](https://github.com/ivaylagergova/ComputerSecurity/wiki/tasklistsvc)|
 |[ipconfig](https://github.com/ivaylagergova/ComputerSecurity/wiki/ipconfig)|
-|[net user](https://github.com/ivaylagergova/ComputerSecurity/wiki/netuser)|
+[net user](https://github.com/ivaylagergova/ComputerSecurity/wiki/netuser)|
 |[net localgroup](https://github.com/ivaylagergova/ComputerSecurity/wiki/netlocalgroup)|
 |[net accounts](https://github.com/ivaylagergova/ComputerSecurity/wiki/netaccounts)|
 |[wmic useraccount get name,sid](https://github.com/ivaylagergova/ComputerSecurity/wiki/wmicuseraccountgetname)|
