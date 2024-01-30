@@ -1,6 +1,7 @@
 # **Добре дошли в публичното хранилище ComputerSecurity!**
 ## Създадено от *Ивайла Гергова*
 
+![Computer Security](https://www.pexels.com/photo/crop-cyber-spy-hacking-computer-system-in-darkness-5240545/)
 
 |Table of contents|
 |-|
