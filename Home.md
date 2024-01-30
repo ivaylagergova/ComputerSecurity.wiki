@@ -3,7 +3,7 @@
 
 |Table of contents|
 |-|
-|[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/1)|
+|[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/ver)|
 |[hostname](https://github.com/ivaylagergova/ComputerSecurity/wiki/2)|
 |[systeminfo](https://github.com/ivaylagergova/ComputerSecurity/wiki/3)|
 |[tasklist /svc](https://github.com/ivaylagergova/ComputerSecurity/wiki/4)|
