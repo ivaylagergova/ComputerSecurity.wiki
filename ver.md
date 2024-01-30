@@ -1,9 +1,9 @@
 # **VER**
 
-|КОНЗОЛНИ КОМАНДИ|
-|-|
+|КОНЗОЛНИ КОМАНДИ||
+|-|-|
 |[ver](https://github.com/ivaylagergova/ComputerSecurity/wiki/ver)
-[hostname](https://github.com/ivaylagergova/ComputerSecurity/wiki/hostname)|
+[hostname](https://github.com/ivaylagergova/ComputerSecurity/wiki/hostname)|vvrby|
 |[systeminfo](https://github.com/ivaylagergova/ComputerSecurity/wiki/systeminfo)|
 |[tasklist/svc](https://github.com/ivaylagergova/ComputerSecurity/wiki/tasklistsvc)|
 |[ipconfig](https://github.com/ivaylagergova/ComputerSecurity/wiki/ipconfig)|
